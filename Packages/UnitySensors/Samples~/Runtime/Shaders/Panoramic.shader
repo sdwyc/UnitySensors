@@ -78,7 +78,7 @@ Shader "UnitySensors/Panoramic"
                     float3(0, 0, 1)
                 );
 
-                return mul(mul(x, y), z);
+                return mul(mul(y, x), z);
             }
 
             fixed4 frag(v2f i) : COLOR
